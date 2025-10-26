@@ -2,6 +2,8 @@
 
 This is a real-time cryptocurrency price chart application built using React and powered by the Binance WebSocket API. It fetches live K-Line (candlestick) data for a specified trading pair and visualizes the updates instantly using the Recharts library.
 
+<img width="897" height="695" alt="Screenshot 2025-10-26 at 20 43 04" src="https://github.com/user-attachments/assets/be3c7312-e0bd-4f75-b8c5-742562bac21d" />
+
 ## ✨ Features
 
 - **Real-Time Data**: Streams live price updates using Binance's free public WebSocket feed
